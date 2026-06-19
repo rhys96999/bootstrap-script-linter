@@ -45,6 +45,10 @@ examples/userdata.sh:8 WARN curl-without-timeout curl should use --max-time or -
 
 This tool is a review helper, not a shell parser or security scanner. It catches pragmatic risks and leaves final judgment to the engineer.
 
+## About Seshnova
+
+This linter is maintained by [Seshnova](https://www.seshnova.com), a UK telecoms software company building modern voice, billing, and operational platforms.
+
 ## License
 
 MIT
